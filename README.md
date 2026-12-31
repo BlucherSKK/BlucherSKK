@@ -41,21 +41,15 @@
 
 ###
 
-<div align="left">
-  <a href="https://discordapp.com/users/657872729126469642/">
-    <img src="https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+<div data-importer="socials" align="left">
+  <a href="https://x.com/BlucherSKK" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
   </a>
-  <br/>
-  <a href="mailto:rus.bondarenko2007@gmail.com">
-    <img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-rus.bondarenko2007%40gmail.com-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="Почта rus.bondarenko2007@gmail.com" />
+  <a href="https://discordapp.com/users/657872729126469642/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
   </a>
-  <br/>
-  <a href="https://x.com/BlucherSKK">
-    <img src="https://img.shields.io/badge/%D0%A2%D0%B2%D0%B8%D1%82%D1%82%D0%B5%D1%80-%40BlucherSKK-000000?style=for-the-badge&logo=x&logoColor=white" alt="Твиттер @BlucherSKK" />
-  </a>
-  <br/>
-  <a href="RESUME.ru.pdf">
-    <img src="https://img.shields.io/badge/-%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-b91c1c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Резюме" />
+  <a href="mailto:rus.bondarenko2007@gmail.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
   </a>
 </div>
 
