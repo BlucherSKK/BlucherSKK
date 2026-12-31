@@ -1,4 +1,5 @@
-<p align="right"><sub><a href="README.en.md">English</a> · <a href="README.de.md">Deutsch</a></sub></p>
+**Русский** | [Deutsch](README.de.md) | [English](README.en.md)
+
 
 <h1 align="left">Кто я?</h1>
 
